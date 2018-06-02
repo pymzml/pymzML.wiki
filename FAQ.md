@@ -1,13 +1,13 @@
 ## Question: Blocked gzip (bgzf) vs igzip #89
 
-### hroest commented 
-_I am trying to understand the difference between blocked gzip [1], [2] used in genomics and the igzip format used here. Is the implementation the same but named differently or this a completely different implementation? Will the tools developed for bgzf also work on igzip compressed mzML files? Given that the format is pretty common in genomics, I wonder whether it would make sense to support this as well?
+**hroest commented** 
+I am trying to understand the difference between blocked gzip [1], [2] used in genomics and the igzip format used here. Is the implementation the same but named differently or this a completely different implementation? Will the tools developed for bgzf also work on igzip compressed mzML files? Given that the format is pretty common in genomics, I wonder whether it would make sense to support this as well?
 
 http://www.htslib.org/doc/bgzip.html
-https://blastedbio.blogspot.ca/2011/11/bgzf-blocked-bigger-better-gzip.html_
+https://blastedbio.blogspot.ca/2011/11/bgzf-blocked-bigger-better-gzip.html
 
-### fu commented 
-_Hi Hannes,
+**fu commented**
+Hi Hannes,
 
 it is not quite the same for two major reasons.
 a) our index is not an additional file (we were using distributed filesystems and the allocation block is so large compared to the index file size that it was really a waste of disk space. I am aware of alternatives that solve that problem but we, in house, had that problem at the time :)
@@ -20,4 +20,4 @@ Hope that helps
 
 Cheers
 
-.c_
+.c
